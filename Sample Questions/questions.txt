@@ -1,0 +1,126 @@
+🟢 Level 1 (Basic SQL)
+Display all employees.
+Display only employee name and email.
+Display employees whose salary is greater than 75,000.
+Display employees whose salary is between 70,000 and 90,000.
+Display employees whose gender is 'Female'.
+Display employees hired after 01-Jan-2022.
+Display employees whose name starts with 'A'.
+Display employees whose name ends with 'a'.
+Display employees whose name contains 'ra'.
+Display employees whose department id is 1.
+Display employees whose job title is 'SQL Developer'.
+Sort employees by salary in ascending order.
+Sort employees by salary in descending order.
+Display the first 5 highest-paid employees.
+Display distinct job titles.
+
+🟡 Level 2 (Aggregate Functions)
+Find the total number of employees.
+Find the highest salary.
+Find the lowest salary.
+Find the average salary.
+Find the total salary paid.
+Count male employees.
+Count female employees.
+Count employees in each department.
+Find the highest salary in each department.
+Find the average salary department-wise.
+
+🟠 Level 3 (GROUP BY & HAVING)
+Display departments having more than 2 employees.
+Display departments whose average salary is greater than 75,000.
+Display job titles having more than 3 employees.
+Find the maximum salary for each job title.
+Find the minimum salary for each department.
+
+🔵 Level 4 (INNER JOIN)
+Display employee name and department name.
+Display employee name, department name, and location.
+Display all employees working in the IT department.
+Display employees working in Chennai.
+Count employees in each department using JOIN.
+Display department names with average employee salary.
+Display employees whose department is Marketing.
+Display employees from the Finance department.
+Display employees along with their manager id and department.
+Display employee names and department locations.
+
+🟣 Level 5 (SELF JOIN)
+Display employee name and manager name.
+Display employees who don't have a manager.
+Display managers with their team members.
+Count employees reporting to each manager.
+Find the manager who manages the highest number of employees.
+
+🟤 Level 6 (Salary History)
+Display the current salary of every employee.
+Display old salary records.
+Display employees who received a salary hike.
+Display salary hike amount for every employee.
+Find employees whose current salary is greater than 80,000.
+Display salary history of employee id = 5.
+Find employees having more than one salary record.
+Display the latest salary date of every employee.
+Find employees whose salary increased by more than ₹5,000.
+Find the first salary of every employee.
+
+🔴 Level 7 (Subqueries)
+Find employees earning more than the average salary.
+Find employees earning the highest salary.
+Find employees earning the second highest salary.
+Find employees earning less than the average salary.
+Find employees working in the department having the highest average salary.
+Find employees working in Chennai.
+Find employees whose salary equals the maximum salary.
+Find departments with no employees.
+Find employees hired before the oldest employee in IT.
+Find employees earning more than their manager.
+
+🟠 Level 8 (Correlated Subqueries)
+Find employees whose salary is higher than the department average.
+Find employees having the highest salary in their department.
+Find employees having the lowest salary in their department.
+Find employees whose current salary is above the company average.
+Find departments whose average salary exceeds the overall average.
+
+🟢 Level 9 (Window Functions)
+Rank employees by salary.
+Dense rank employees by salary.
+Row number based on hire date.
+Rank employees department-wise.
+Find the highest-paid employee in every department using ROW_NUMBER().
+Find the second highest-paid employee in each department.
+Display previous salary using LAG().
+Display next salary using LEAD().
+Calculate salary difference using LAG().
+Display cumulative salary using SUM() OVER().
+
+🔥 Level 10 (Advanced)
+Find duplicate salaries.
+Find employees who never received a salary hike.
+Find employees who received exactly one salary hike.
+Find departments where every employee earns more than ₹70,000.
+Find departments where at least one employee earns more than ₹1,00,000.
+Display the top 3 highest-paid employees.
+Display the lowest-paid employee in each department.
+Find employees hired in the same year.
+Display current salary and previous salary together.
+Calculate salary growth percentage for every employee.
+Find employees whose salary increased by more than 10%.
+Find employees whose current salary is double their initial salary.
+Find employees with the longest service.
+Find employees who joined on the same date.
+Display salary hike dates for every employee.
+Find departments with the highest total salary expense.
+Find the department with the highest average salary.
+Find the youngest employee.
+Find the oldest employee.
+Display a complete employee report:
+Employee Name
+Department Name
+Manager Name
+Current Salary
+Hire Date
+Job Title
+
